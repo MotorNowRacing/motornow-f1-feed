@@ -11,17 +11,17 @@
   "drivers": [
     {
       "name": "Hugo Gómez",
-      "primary_points": 441,
+      "primary_points": 466,
       "mexico_points": 25,
-      "combined_points": 466,
+      "combined_points": 491,
       "team": "RedBull Racing Team",
       "position_preview": 1
     },
     {
       "name": "Vicente Fernández",
-      "primary_points": 358,
+      "primary_points": 378,
       "mexico_points": 20,
-      "combined_points": 378,
+      "combined_points": 398,
       "team": "TCC",
       "position_preview": 2
     },
@@ -34,26 +34,26 @@
       "position_preview": 3
     },
     {
+      "name": "Roberto Peña",
+      "primary_points": 248,
+      "mexico_points": 10,
+      "combined_points": 258,
+      "team": "Los Navarros",
+      "position_preview": 4
+    },
+    {
       "name": "Eric Fructuoso",
       "primary_points": 239,
       "mexico_points": 13,
       "combined_points": 252,
       "team": "GTSpain92",
-      "position_preview": 4
-    },
-    {
-      "name": "Roberto Peña",
-      "primary_points": 221,
-      "mexico_points": 10,
-      "combined_points": 231,
-      "team": "Los Navarros",
       "position_preview": 5
     },
     {
       "name": "Víctor Gabriel",
-      "primary_points": 205,
+      "primary_points": 218,
       "mexico_points": 11,
-      "combined_points": 216,
+      "combined_points": 229,
       "team": "TCC",
       "position_preview": 6
     },
@@ -67,17 +67,17 @@
     },
     {
       "name": "Dani Martinez",
-      "primary_points": 135,
+      "primary_points": 151,
       "mexico_points": 9,
-      "combined_points": 144,
+      "combined_points": 160,
       "team": "MNTeam",
       "position_preview": 8
     },
     {
       "name": "Jose Fructuoso",
-      "primary_points": 119,
+      "primary_points": 129,
       "mexico_points": 7,
-      "combined_points": 126,
+      "combined_points": 136,
       "team": "GTSpain92 II",
       "position_preview": 9
     },
@@ -165,16 +165,16 @@
   "teams": [
     {
       "team": "RedBull Racing Team",
-      "primary_points": 591,
+      "primary_points": 616,
       "mexico_points": 41,
-      "combined_points": 632,
+      "combined_points": 657,
       "position_preview": 1
     },
     {
       "team": "TCC",
-      "primary_points": 544,
+      "primary_points": 577,
       "mexico_points": 31,
-      "combined_points": 575,
+      "combined_points": 608,
       "position_preview": 2
     },
     {
@@ -193,23 +193,23 @@
     },
     {
       "team": "Los Navarros",
-      "primary_points": 254,
+      "primary_points": 281,
       "mexico_points": 10,
-      "combined_points": 264,
+      "combined_points": 291,
       "position_preview": 5
     },
     {
       "team": "MNTeam",
-      "primary_points": 181,
+      "primary_points": 197,
       "mexico_points": 9,
-      "combined_points": 190,
+      "combined_points": 206,
       "position_preview": 6
     },
     {
       "team": "GTSpain92 II",
-      "primary_points": 123,
+      "primary_points": 133,
       "mexico_points": 7,
-      "combined_points": 130,
+      "combined_points": 140,
       "position_preview": 7
     },
     {

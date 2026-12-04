@@ -4,8 +4,8 @@
   "status": "PREVIEW_NOT_OFFICIAL",
   "publishable": false,
   "source_coverage": "Original 20 reviewed F1 races plus strictly screened new completed sessions",
-  "race_count": 22,
-  "latest_race_session_id": "2026_11_26_23_7_RACE",
+  "race_count": 23,
+  "latest_race_session_id": "2026_12_3_23_6_RACE",
   "excluded": [
     {
       "session_id": "2026_4_9_22_8_RACE",
@@ -21,6 +21,112 @@
     }
   ],
   "races": [
+    {
+      "session_id": "2026_12_3_23_6_RACE",
+      "championship_id": "290506bc-5942-420b-8804-e5d4e4425a8e",
+      "event": "MN-Yas Marina F1 Grand Prix, United Arab Emirates",
+      "completed_at": "2026-12-03T23:06:00+01:00",
+      "track": "MN-ABUDHABI_GP",
+      "source": "https://es3.assettohosting.com:50835/results/download/2026_12_3_23_6_RACE.json",
+      "source_sha256": "5c5f7a7090a2ec50a67855d70ea0e900bca0d4b34ae8edcf2954741541cf884f",
+      "participants": 7,
+      "podium": [
+        {
+          "position": 1,
+          "driver": "Hugo Gómez",
+          "team": "RedBull Racing Team"
+        },
+        {
+          "position": 2,
+          "driver": "Vicente Fernández",
+          "team": "TCC"
+        },
+        {
+          "position": 3,
+          "driver": "Dani Martinez",
+          "team": "MNTeam"
+        }
+      ],
+      "results": [
+        {
+          "position": 1,
+          "driver": "Hugo Gómez",
+          "team_at_race": "RedBull Racing Team",
+          "car": "acfl_f1_2026_redbull",
+          "grid_position": 1,
+          "laps": 37,
+          "best_lap_ms": 83877,
+          "penalty_ms": 0,
+          "disqualified": false
+        },
+        {
+          "position": 2,
+          "driver": "Vicente Fernández",
+          "team_at_race": "TCC",
+          "car": "acfl_f1_2026_williams",
+          "grid_position": 2,
+          "laps": 37,
+          "best_lap_ms": 85254,
+          "penalty_ms": 0,
+          "disqualified": false
+        },
+        {
+          "position": 3,
+          "driver": "Dani Martinez",
+          "team_at_race": "MNTeam",
+          "car": "acfl_f1_2026_mclaren",
+          "grid_position": 5,
+          "laps": 37,
+          "best_lap_ms": 85855,
+          "penalty_ms": 0,
+          "disqualified": false
+        },
+        {
+          "position": 4,
+          "driver": "Víctor Gabriel",
+          "team_at_race": "TCC",
+          "car": "acfl_f1_2026_williams",
+          "grid_position": 6,
+          "laps": 37,
+          "best_lap_ms": 86313,
+          "penalty_ms": 0,
+          "disqualified": false
+        },
+        {
+          "position": 5,
+          "driver": "Roberto Peña",
+          "team_at_race": "Los Navarros",
+          "car": "acfl_f1_2026_mclaren",
+          "grid_position": 4,
+          "laps": 37,
+          "best_lap_ms": 86145,
+          "penalty_ms": 0,
+          "disqualified": false
+        },
+        {
+          "position": 6,
+          "driver": "Jose Fructuoso",
+          "team_at_race": "GTSpain92 II",
+          "car": "acfl_f1_2026_mclaren",
+          "grid_position": 7,
+          "laps": 36,
+          "best_lap_ms": 88463,
+          "penalty_ms": 0,
+          "disqualified": false
+        },
+        {
+          "position": 7,
+          "driver": "Eric Fructuoso",
+          "team_at_race": "GTSpain92",
+          "car": "acfl_f1_2026_mclaren",
+          "grid_position": 3,
+          "laps": 7,
+          "best_lap_ms": 87154,
+          "penalty_ms": 0,
+          "disqualified": true
+        }
+      ]
+    },
     {
       "session_id": "2026_11_26_23_7_RACE",
       "championship_id": "290506bc-5942-420b-8804-e5d4e4425a8e",
